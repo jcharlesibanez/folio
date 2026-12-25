@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Folio
+Comment=Read PDFs as books on your desk
+Exec=/home/jcharles/.local/bin/folio %F
+Icon=folio
+Terminal=false
+Categories=Office;Viewer;
+Keywords=pdf;book;read;desk;
+StartupWMClass=folio

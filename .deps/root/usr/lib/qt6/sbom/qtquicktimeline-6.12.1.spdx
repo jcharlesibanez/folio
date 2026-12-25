@@ -1,0 +1,296 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtquicktimeline-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/qtquicktimeline-6.12.1-host-linux-x86_64-target-linux-x86_64-1be689af-f03b-587e-a32e-17981848eebf
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 4.5.1, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-11-23T17:10:45Z
+ExternalDocumentRef: DocumentRef-qtdeclarative-025ab73eb77f https://qt.io/spdxdocs/qtdeclarative-6.12.1-host-linux-x86_64-target-linux-x86_64-1be689af-f03b-587e-a32e-17981848eebf SHA1: e62fe12bfd369cd5c1fe6c5c411a8b1b6613f70d
+ExternalDocumentRef: DocumentRef-qtbase-3f6073ac1705 https://qt.io/spdxdocs/qtbase-6.12.1+dirty-host-linux-x86_64-target-linux-x86_64-2aed77a4-1cec-5c0d-92ff-1815a7ba15a3 SHA1: 1d87633da1bb15d6292b5cb9e19d78207a214f55
+
+PackageName: qtquicktimeline
+SPDXID: SPDXRef-Package-qtquicktimeline-29604dc83dfd
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtquicktimeline:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline@6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtquicktimeline.git@62a6478a3923a31152370d850d1408f5da51d161
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 4.5.1 with RelWithDebInfo configuration for Linux (x86_64)</text>
+FilesAnalyzed: false
+BuiltDate: 2026-11-23T17:10:45Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtquicktimeline-29604dc83dfd
+Relationship: SPDXRef-Package-qtquicktimeline-system-build-tool-CMake-29604dc83dfd BUILD_DEPENDENCY_OF SPDXRef-Package-qtquicktimeline-29604dc83dfd
+RelationshipComment: <text>SPDXRef-Package-qtquicktimeline-29604dc83dfd is built using CMake version 4.5.1</text>
+Relationship: SPDXRef-Package-qtquicktimeline-system-build-tool-CMake-generator-Ninja-29604dc83dfd BUILD_DEPENDENCY_OF SPDXRef-Package-qtquicktimeline-29604dc83dfd
+RelationshipComment: <text>SPDXRef-Package-qtquicktimeline-29604dc83dfd is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja' version '1.13.2'</text>
+Relationship: SPDXRef-Package-qtquicktimeline-system-build-tool-Compiler-GNU-29604dc83dfd BUILD_DEPENDENCY_OF SPDXRef-Package-qtquicktimeline-29604dc83dfd
+RelationshipComment: <text>SPDXRef-Package-qtquicktimeline-29604dc83dfd is built by compiler: 'GNU' version: '16.2.1' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-qtquicktimeline-system-build-tool-Linker-GNU-29604dc83dfd BUILD_DEPENDENCY_OF SPDXRef-Package-qtquicktimeline-29604dc83dfd
+RelationshipComment: <text>SPDXRef-Package-qtquicktimeline-29604dc83dfd is built by linker 'GNU' version '2.47' frontend variant: 'GNU'</text>
+
+PackageName: QuickTimelineBlendTrees
+SPDXID: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd
+PackageDownloadLocation: git://code.qt.io/qt/qtquicktimeline.git@62a6478a3923a31152370d850d1408f5da51d161
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtquicktimeline@62a6478?library_name=QuickTimelineBlendTrees#src/timeline/blendtrees
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline-QuickTimelineBlendTrees@62a6478?vcs_url=https://code.qt.io/qt/qtquicktimeline.git@62a6478&library_name=QuickTimelineBlendTrees#src/timeline/blendtrees
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QuickTimelineBlendTrees
+CMake exported target name: Qt6::QuickTimelineBlendTrees
+Contained in CMake package: Qt6QuickTimelineBlendTrees
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtquicktimeline:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 96e163471b62a41c6ce55d16a435afd52b6caed0
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtquicktimeline-29604dc83dfd CONTAINS SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Quick-025ab73eb77f
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-Core-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Qml-025ab73eb77f
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd DEPENDS_ON SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd
+
+FileName: ./lib/libQt6QuickTimelineBlendTrees.so.6.12.1
+SPDXID: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd
+FileType: BINARY
+FileChecksum: SHA1: a9ab827af1bcf478063b0cca72e82afb076bf93c
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd CONTAINS SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/include/QtQuickTimelineBlendTrees/qtquicktimelineblendtreesexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qblendtreenode.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qblendtreenode_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qtimelineanimationnode.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qtimelineanimationnode_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qblendanimationnode.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qblendanimationnode_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qtquicktimelineblendtreesglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/blendtrees/qtquicktimelineblendtreesglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/blendtrees/quicktimelineblendtrees_qmltyperegistrations.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimelineBlendTrees-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/blendtrees/.qt/rcc/qrc_qmake_QtQuick_Timeline_BlendTrees.cpp
+
+PackageName: qtquicktimelineblendtreesplugin
+SPDXID: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd
+PackageDownloadLocation: git://code.qt.io/qt/qtquicktimeline.git@62a6478a3923a31152370d850d1408f5da51d161
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtquicktimeline@62a6478?library_name=qtquicktimelineblendtreesplugin#src/timeline/blendtrees
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline-qtquicktimelineblendtreesplugin@62a6478?vcs_url=https://code.qt.io/qt/qtquicktimeline.git@62a6478&library_name=qtquicktimelineblendtreesplugin#src/timeline/blendtrees
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: qtquicktimelineblendtreesplugin
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtquicktimeline:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 26b47d4e0745e1688e03d9168e0efc3229437f19
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtquicktimeline-29604dc83dfd CONTAINS SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Qml-025ab73eb77f
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd DEPENDS_ON SPDXRef-Package-qtquicktimeline-qt-module-QuickTimelineBlendTrees-29604dc83dfd
+
+FileName: ./lib/qt6/qml/QtQuick/Timeline/BlendTrees/libqtquicktimelineblendtreesplugin.so
+SPDXID: SPDXRef-PackagedFile-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd
+FileType: BINARY
+FileChecksum: SHA1: 42897d12d550aacb5fa53d4a695d45e43f6de0ad
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd CONTAINS SPDXRef-PackagedFile-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd
+Relationship: SPDXRef-PackagedFile-qt-plugin-qtquicktimelineblendtreesplugin-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/blendtrees/qtquicktimelineblendtreesplugin_QtQuickTimelineBlendTreesPlugin.cpp
+
+PackageName: QuickTimeline
+SPDXID: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd
+PackageDownloadLocation: git://code.qt.io/qt/qtquicktimeline.git@62a6478a3923a31152370d850d1408f5da51d161
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtquicktimeline@62a6478?library_name=QuickTimeline#src/timeline
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline-QuickTimeline@62a6478?vcs_url=https://code.qt.io/qt/qtquicktimeline.git@62a6478&library_name=QuickTimeline#src/timeline
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QuickTimeline
+CMake exported target name: Qt6::QuickTimeline
+Contained in CMake package: Qt6QuickTimeline
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtquicktimeline:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: bb34da55dccc2f8e85a964527be5df9b162a5415
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtquicktimeline-29604dc83dfd CONTAINS SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Quick-025ab73eb77f
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-Core-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Qml-025ab73eb77f
+
+FileName: ./lib/libQt6QuickTimeline.so.6.12.1
+SPDXID: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd
+FileType: BINARY
+FileChecksum: SHA1: 95a5230950d1e0a53e9096036cf8abaa73d36e69
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd CONTAINS SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/include/QtQuickTimeline/qtquicktimelineexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquickkeyframedatautils_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquickkeyframe.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquickkeyframe_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquicktimeline.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquicktimeline_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquicktimelineanimation.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qquicktimelineanimation_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qtquicktimelineglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/qtquicktimelineglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/quicktimeline_qmltyperegistrations.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/.qt/rcc/qrc_qmake_QtQuick_Timeline.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QuickTimeline-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtquicktimeline/src/timeline/doc/qtquicktimeline.qdocconf
+
+PackageName: qtquicktimelineplugin
+SPDXID: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd
+PackageDownloadLocation: git://code.qt.io/qt/qtquicktimeline.git@62a6478a3923a31152370d850d1408f5da51d161
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtquicktimeline@62a6478?library_name=qtquicktimelineplugin#src/timeline
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtquicktimeline-qtquicktimelineplugin@62a6478?vcs_url=https://code.qt.io/qt/qtquicktimeline.git@62a6478&library_name=qtquicktimelineplugin#src/timeline
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: qtquicktimelineplugin
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtquicktimeline:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: dc9f7217ad23d7067df060f5b90caf1a3fe8c878
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtquicktimeline-29604dc83dfd CONTAINS SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd DEPENDS_ON DocumentRef-qtbase-3f6073ac1705:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-3f6073ac1705
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd DEPENDS_ON DocumentRef-qtdeclarative-025ab73eb77f:SPDXRef-Package-qtdeclarative-qt-module-Qml-025ab73eb77f
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd DEPENDS_ON SPDXRef-Package-qtquicktimeline-qt-module-QuickTimeline-29604dc83dfd
+
+FileName: ./lib/qt6/qml/QtQuick/Timeline/libqtquicktimelineplugin.so
+SPDXID: SPDXRef-PackagedFile-qt-plugin-qtquicktimelineplugin-29604dc83dfd
+FileType: BINARY
+FileChecksum: SHA1: 9c75cca6851c966977a0dcce5c241f87e4047c3e
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtquicktimeline-qt-plugin-qtquicktimelineplugin-29604dc83dfd CONTAINS SPDXRef-PackagedFile-qt-plugin-qtquicktimelineplugin-29604dc83dfd
+Relationship: SPDXRef-PackagedFile-qt-plugin-qtquicktimelineplugin-29604dc83dfd GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtquicktimeline/src/timeline/qtquicktimelineplugin_QtQuickTimelinePlugin.cpp
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-qtquicktimeline-system-build-tool-CMake-29604dc83dfd
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 4.5.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtquicktimelineSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-qtquicktimeline-system-build-tool-CMake-generator-Ninja-29604dc83dfd
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.13.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtquicktimelineSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-qtquicktimeline-system-build-tool-Compiler-GNU-29604dc83dfd
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 16.2.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Linux' (x86_64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtquicktimelineSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker GNU
+SPDXID: SPDXRef-Package-qtquicktimeline-system-build-tool-Linker-GNU-29604dc83dfd
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 2.47
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtquicktimelineSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

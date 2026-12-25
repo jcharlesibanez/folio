@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Service
+MimeType=application/pdf;
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-Protocols=file
+X-KDE-Priority=TopLevel
+Actions=openInFolio
+
+[Desktop Action openInFolio]
+Name=Open in Folio
+Icon=folio
+Exec=/home/jcharles/.local/bin/folio %F

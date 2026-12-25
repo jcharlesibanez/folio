@@ -1,0 +1,294 @@
+[
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "BlendAnimationNode"
+                    }
+                ],
+                "className": "QBlendAnimationNode",
+                "lineNumber": 26,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 0,
+                        "lineNumber": 29,
+                        "name": "source1",
+                        "notify": "source1Changed",
+                        "override": false,
+                        "read": "source1",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QBlendTreeNode*",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setSource1"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 1,
+                        "lineNumber": 30,
+                        "name": "source2",
+                        "notify": "source2Changed",
+                        "override": false,
+                        "read": "source2",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QBlendTreeNode*",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setSource2"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 2,
+                        "lineNumber": 31,
+                        "name": "weight",
+                        "notify": "weightChanged",
+                        "override": false,
+                        "read": "weight",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "qreal",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setWeight"
+                    }
+                ],
+                "qualifiedClassName": "QBlendAnimationNode",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 49,
+                        "name": "source1Changed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 50,
+                        "name": "source2Changed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 51,
+                        "name": "weightChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 3,
+                        "lineNumber": 46,
+                        "name": "handleInputFrameDataChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QBlendTreeNode"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qblendanimationnode_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "BlendTreeNode"
+                    },
+                    {
+                        "name": "QML.Creatable",
+                        "value": "false"
+                    },
+                    {
+                        "name": "QML.UncreatableReason",
+                        "value": "Interface Class"
+                    }
+                ],
+                "className": "QBlendTreeNode",
+                "lineNumber": 26,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 0,
+                        "lineNumber": 29,
+                        "name": "outputEnabled",
+                        "notify": "outputEnabledChanged",
+                        "override": false,
+                        "read": "outputEnabled",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setOutputEnabled"
+                    }
+                ],
+                "qualifiedClassName": "QBlendTreeNode",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 41,
+                        "name": "frameDataChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 42,
+                        "name": "outputEnabledChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 2,
+                        "lineNumber": 48,
+                        "name": "handleFrameDataChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qblendtreenode_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "TimelineAnimationNode"
+                    }
+                ],
+                "className": "QTimelineAnimationNode",
+                "lineNumber": 27,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 0,
+                        "lineNumber": 30,
+                        "name": "animation",
+                        "notify": "animationChanged",
+                        "override": false,
+                        "read": "animation",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QQuickTimelineAnimation*",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setAnimation"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 1,
+                        "lineNumber": 31,
+                        "name": "timeline",
+                        "notify": "timelineChanged",
+                        "override": false,
+                        "read": "timeline",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QQuickTimeline*",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setTimeline"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 2,
+                        "lineNumber": 32,
+                        "name": "currentFrame",
+                        "notify": "currentFrameChanged",
+                        "override": false,
+                        "read": "currentFrame",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "qreal",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setCurrentFrame"
+                    }
+                ],
+                "qualifiedClassName": "QTimelineAnimationNode",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 47,
+                        "name": "animationChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 48,
+                        "name": "timelineChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 49,
+                        "name": "currentFrameChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QBlendTreeNode"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qtimelineanimationnode_p.h",
+        "outputRevision": 69
+    }
+]
