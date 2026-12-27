@@ -1,3 +1,4 @@
+# ps: this is all vibecoded w claude :(
 # Folio
 Read PDFs as books on a 3D desk.
 
